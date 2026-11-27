@@ -88,6 +88,12 @@ Il faudra ensuite ajouter le chemin absolu au `php.ini`. Par exemple si elle est
 extension = /home/[compte]/[extension].so
 ```
 
+Le nom du fichier extension contient parfois le numéro de version.
+> exemple :
+```ini
+extension=/home/[compte]/extensions/apcu-8.5.so
+```
+
 ### Depuis des paquets de distribution
 
 Certaines extensions sont complexes voire impossibles à compiler à la main. Il est possible de récupérer un `.so` depuis
