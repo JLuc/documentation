@@ -41,14 +41,20 @@ Pour voir la liste des extensions déjà chargées sur votre compte :
 grep extension /home/[compte]/admin/config/php/php.ini
 ```
 
-Pour charger une extension incluse dans PHP, vous n'aurez pas besoin de spécifier le répertoire complet, seul le nom du
-fichier suffit :
+Pour charger une extension incluse dans PHP, vous devez la déclarer dans le php.ini. Pour cela, n'aurez pas besoin de spécifier le répertoire complet, seul le nom du fichier suffit :
 
 ```ini
+# exemple : `imap`, `intl`...
 extension = [extension].so
 ```
 
-> Exemples : `imap`, `intl`.
+Ou bien : 
+
+> Exemple :
+> ```
+> extension=/home/moncompte/extensions/imagick-8.5.so
+> extension=/home/moncompte/extensions/apcu-8.5.so
+> ```
 
 ### Depuis PECL
 
